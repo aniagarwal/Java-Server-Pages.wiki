@@ -34,7 +34,7 @@ Advantages of JSP:
 
 Refrences:
 
-https://www.javatpoint.com/
+https://www.javatpoint.com/                                 
 https://en.wikipedia.org/wiki/JavaServer_Pages            
 https://www.studytonight.com/jsp/                              
 http://www.oracle.com/technetwork/java/index-jsp-138231.html                       
